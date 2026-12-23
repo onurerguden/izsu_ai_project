@@ -2,7 +2,7 @@
 
 A research pipeline for drinking-water safety in İzmir, combining **current-state classification** with **future safety-trend prediction**. The repository contains data-refresh and cleaning scripts, a shared Health Factor calculation, model comparisons and reviewer-facing outputs.
 
-[Case study](https://onurerguden.dev/en/projects/water-safety) · [Research context and current status](https://onurerguden.dev/en/research) · [Onur Ergüden](https://onurerguden.dev)
+[Case study](https://onurerguden.dev/en/projects/water-safety) · [Research overview](https://onurerguden.dev/en/research) · [Onur Ergüden](https://onurerguden.dev)
 
 ## How it works
 
@@ -59,6 +59,10 @@ Inspect the [reactive metrics](models/outputs/reactive/reactive_model_metrics.cs
 
 ## Research
 
-The project supports *Two-layered Artificial Intelligence System to Assess and Forecast the Safety Level of Drinking Water Resources*, co-authored by O. Ergüden, B. Ceylani, A. Şengül, S. Yılmaz, E. Yılmaz, M. Y. Kalkan and D. E. Fawzy. See the [portfolio research page](https://onurerguden.dev/en/research) for current publication status and context.
+[Two-layered artificial intelligence system to assess and forecast the safety level of drinking water resources](https://dergipark.org.tr/en/pub/ijea/article/1909728)
+
+Onur Ergüden, Cem Başar Ceylani, Efe Ayhan Şengül, Sıla Yılmaz, Ege Yılmaz, Diaa Gadelmavla, Mirkan Yusuf Kalkan
+
+*International Journal of Engineering Approaches*, 3(2), 12–19. 21 December 2026. [DOI 10.66160/ijea.1909728](https://doi.org/10.66160/ijea.1909728)
 
 This repository is a research implementation, not an operational certification of drinking-water safety.
